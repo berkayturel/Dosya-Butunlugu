@@ -41,6 +41,7 @@ değeri birbirlerini doğruluyor.
 
 
 İndirilen dosya: (https://git-scm.com/install/windows)
+Karşılaştırdığım veri (https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2)
 
 
 
@@ -58,9 +59,7 @@ sha256sum Git-2.56.1.2-64-bit.exe
 
 ## Örnek 3: Birden çok dosyayı kontrol etme
 
-Klasöre deneme1 ve deneme2 olacak şekilde iki metin belgesi ekledim ve ilk olarak hash değerlerini kontrol ettim ve sonrasınsında checksums.sha komutu ile
-
-dosyaların hash değerlerini kaydettim.Ve sonrasında (ÖRNEK.3.2) göründüğü gibi metin belgesini değiştirdim ve yeniden hash değerlerini kontrol ettim.Değiştirdiğim dosyanın Hash değerlerinin değiştiğini fark ettim ama her zaman dosyalar bu kadar az hash değeri olmuyor belkide binlerce dosyanın hash değerine bakmalıyız ve bunu kontrol edemeyiz işte burda sha256sum -c checksums.sha (ÖRNEK.3.3) komutunu kullanarak hangi dosyaların hash değerinin (dosyanın değiştiğini) kolay bir şekilde öğrenebiliriz.İki dosyayla yaptığım kontrolde deneme1.txt dosyasını değiştirdiğim için bu dosya FAILED, değiştirmediğim deneme2.txt ise OK sonucunu verdi.
+Klasöre deneme1 ve deneme2 olacak şekilde iki metin belgesi ekledim ve ilk olarak hash değerlerini kontrol ettim ve sonrasınsında checksums.sha komutu ile dosyaların hash değerlerini kaydettim.Ve sonrasında (ÖRNEK.3.2) göründüğü gibi metin belgesini değiştirdim ve yeniden hash değerlerini kontrol ettim.Değiştirdiğim dosyanın Hash değerlerinin değiştiğini fark ettim ama her zaman dosyalar bu kadar az hash değeri olmuyor belkide binlerce dosyanın hash değerine bakmalıyız ve bunu kontrol edemeyiz işte burda sha256sum -c checksums.sha (ÖRNEK.3.3) komutunu kullanarak hangi dosyaların hash değerinin (dosyanın değiştiğini) kolay bir şekilde öğrenebiliriz.İki dosyayla yaptığım kontrolde deneme1.txt dosyasını değiştirdiğim için bu dosya FAILED, değiştirmediğim deneme2.txt ise OK sonucunu verdi.
 
 
 
