@@ -1,4 +1,4 @@
-\# SHA-256 ile Dosya Bütünlüğü Kontrolü
+# SHA-256 ile Dosya Bütünlüğü Kontrolü
 
 
 
@@ -6,13 +6,13 @@ Kaynak: https://sha256sum.com/
 
 
 
-\## Amaç
+## Amaç
 
 Bir dosyanın içeriği değiştiğinde SHA-256 hash değerinin de değiştiğini gözlemlemek.
 
 
 
-\## Örnek 1: Hash oluşturma
+## Örnek 1: Hash oluşturma
 
 Bir metin belgesi oluşturdum ve git bash te alttaki komutu çalıştırdım ve bu metin belgesinin bana hash değerini gösterdi.
 
@@ -28,11 +28,11 @@ sha256sum deneme1.txt
 
 
 
-!\[Örnek 1](ÖRNEK.1.png)
+![Örnek 1](ÖRNEK.1.png)
 
 
 
-\## Örnek 2: İndirilen dosyayı doğrulama
+## Örnek 2: İndirilen dosyayı doğrulama
 
 Bu örnekte komutları çalıştırdığım git kurulum dosyasının hash değerlerini doğrulamak istedim github sitesindeki hash değeri ile benim bulduğum hash
 
@@ -52,11 +52,11 @@ sha256sum Git-2.56.1.2-64-bit.exe
 
 
 
-!\[Örnek 2](ÖRNEK.2.png)
+![Örnek 2](ÖRNEK.2.png)
 
 
 
-\## Örnek 3: Birden çok dosyayı kontrol etme
+## Örnek 3: Birden çok dosyayı kontrol etme
 
 Klasöre deneme1 ve deneme2 olacak şekilde iki metin belgesi ekledim ve ilk olarak hash değerlerini kontrol ettim ve sonrasınsında checksums.sha komutu ile
 
@@ -77,15 +77,15 @@ sha256sum -c checksums.sha
 
 
 
-!\[Örnek 3 - ilk hash değerleri](ÖRNEK.3.png)
+![Örnek 3 - ilk hash değerleri](ÖRNEK.3.1.png)
 
-!\[Örnek 3 - dosyayı değiştirme](ÖRNEK.3.2.png)
+![Örnek 3 - dosyayı değiştirme](ÖRNEK.3.2.png)
 
-!\[Örnek 3 - kontrol sonucu](ÖRNEK.3.3.png)
+![Örnek 3 - kontrol sonucu](ÖRNEK.3.3.png)
 
 
 
-\## Sonuç
+## Sonuç
 
 Bu çalışmada hash değerinin aynı bir parmak izi gibi özel olduğunu ufak değişikliklerde bile değerinin değiştiğini gösterdim. İndirdiğim Git kurulum dosyasının hash değeri, yayın sayfasındaki değerle eşleşti.Büyük projelerde hangi dosyalarda değişiklik yapıldığını öğrenmek için hash değerini kolay bir şekilde nasıl karşılaştırabileceğimizi gösterdim.Böylece hash değerinin içerik değişikliğini tespit edebildiğini gördüm.Ancak hash değeri içeriği kimin değiştirdiğini göstermez.
 
