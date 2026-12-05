@@ -14,7 +14,7 @@ Bir dosyanın içeriği değiştiğinde SHA-256 hash değerinin de değiştiğin
 
 ## Örnek 1: Hash oluşturma
 
-Bir metin belgesi oluşturdum ve git bash te alttaki komutu çalıştırdım ve bu metin belgesinin bana hash değerini gösterdi.
+Bir metin belgesi oluşturdum ve git bash te alttaki komutu çalıştırdım ve bu metin belgesinin hash değerini gösterdi.
 
 Not:Hash dosyanın parmak izi gibidir ve dosyada bir değişiklik olup olmadadığını alnamamızı sağlar.
 
