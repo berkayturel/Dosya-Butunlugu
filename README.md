@@ -70,7 +70,7 @@ sha256sum deneme1.txt deneme2.txt
 
 sha256sum deneme1.txt deneme2.txt > checksums.sha
 
-\# deneme1.txt dosyasını değiştirip kaydettikten sonra alttaki komutu tekrardan çalıştırdım
+# deneme1.txt dosyasını değiştirip kaydettikten sonra alttaki komutu tekrardan çalıştırdım
 sha256sum -c checksums.sha
 
 ```
